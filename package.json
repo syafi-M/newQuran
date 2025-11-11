@@ -1,0 +1,26 @@
+{
+  "name": "alquran",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@solidjs/meta": "^0.29.4",
+    "@solidjs/router": "^0.15.3",
+    "@tailwindcss/vite": "^4.1.11",
+    "remixicon": "^4.6.0",
+    "solid-app-router": "^0.4.2",
+    "solid-js": "^1.9.7",
+    "solid-meta": "^0.28.1",
+    "solid-toast": "^0.5.0",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0",
+    "vite-plugin-solid": "^2.11.7"
+  }
+}
